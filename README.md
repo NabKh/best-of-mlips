@@ -52,247 +52,247 @@ Universal potentials carry two kinds of labels: the license of the released weig
 
 _Pretrained interatomic potentials meant to be used across most of the periodic table. Labels give the license of the weights (which can differ from the code license) and the level of theory of the training data._
 
-<details><summary><b><a href="https://github.com/deepmodeling/deepmd-kit">DeePMD-kit</a></b> (🥇30 ·  ⭐ 2.1K) - Code and the DPA-3.1 and DPA-4 models; DPA-3.1-3M has one head per training set in the OpenLAM collection. <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code> <code>weights: CC-BY-4.0</code> <code>weights: LGPL-3.0</code> <code>PBE(+U)</code> <code>multi-head</code></summary>
+<details><summary><b><a href="https://github.com/deepmodeling/deepmd-kit">DeePMD-kit</a></b> (🥇32 ·  ⭐ 2.1K · 📈) - Code and the DPA-3.1 and DPA-4 models; DPA-3.1-3M has one head per training set in the OpenLAM collection. <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code> <code>weights: CC-BY-4.0</code> <code>weights: LGPL-3.0</code> <code>PBE(+U)</code> <code>multi-head</code></summary>
 
-- [GitHub](https://github.com/deepmodeling/deepmd-kit) (👨‍💻 96 · 🔀 630 · 📥 79K · 📦 63 · 📋 1.2K - 13% open · ⏱️ 21.10.2026):
+- [GitHub](https://github.com/deepmodeling/deepmd-kit) (👨‍💻 110 · 🔀 650 · 📥 84K · 📦 73 · 📋 1.3K - 11% open · ⏱️ 10.12.2026):
 
 	```
 	git clone https://github.com/deepmodeling/deepmd-kit
 	```
-- [PyPi](https://pypi.org/project/deepmd-kit) (📥 17K / month):
+- [PyPi](https://pypi.org/project/deepmd-kit) (📥 70K / month):
 	```
 	pip install deepmd-kit
 	```
 </details>
-<details><summary><b><a href="https://github.com/facebookresearch/fairchem">fairchem</a></b> (🥇27 ·  ⭐ 2.3K) - eqV2, eSEN and UMA models trained on OMat24, OMol25, OC20 and related FAIR datasets. UMA weights are gated on Hugging.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>weights: custom (Meta)</code> <code>PBE(+U)</code> <code>ωB97M</code> <code>multi-head</code></summary>
+<details><summary><b><a href="https://github.com/materialyzeai/matgl">MatGL</a></b> (🥇29 ·  ⭐ 580 · 📈) - M3GNet, CHGNet and TensorNet models, including the MatPES PBE and r2SCAN potentials. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code>weights: not stated</code> <code>PBE(+U)</code> <code>r2SCAN</code></summary>
 
-- [GitHub](https://github.com/facebookresearch/fairchem) (👨‍💻 75 · 🔀 500 · 📋 620 - 2% open · ⏱️ 22.10.2026):
-
-	```
-	git clone https://github.com/facebookresearch/fairchem
-	```
-- [PyPi](https://pypi.org/project/fairchem-core) (📥 19K / month):
-	```
-	pip install fairchem-core
-	```
-</details>
-<details><summary><b><a href="https://github.com/mir-group/nequip">NequIP</a></b> (🥇27 ·  ⭐ 970) - Code and the Nequip-MP-L, -OAM-L and -OAM-XL foundation models. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>weights: CC-BY-4.0</code> <code>PBE(+U)</code></summary>
-
-- [GitHub](https://github.com/mir-group/nequip) (👨‍💻 46 · 🔀 210 · 📦 59 · 📋 130 - 2% open · ⏱️ 31.08.2026):
-
-	```
-	git clone https://github.com/mir-group/nequip
-	```
-- [PyPi](https://pypi.org/project/nequip) (📥 5.6K / month):
-	```
-	pip install nequip
-	```
-</details>
-<details><summary><b><a href="https://github.com/materialyzeai/matgl">MatGL</a></b> (🥇27 ·  ⭐ 580) - M3GNet, CHGNet and TensorNet models, including the MatPES PBE and r2SCAN potentials. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code>weights: not stated</code> <code>PBE(+U)</code> <code>r2SCAN</code></summary>
-
-- [GitHub](https://github.com/materialyzeai/matgl) (👨‍💻 30 · 🔀 120 · 📦 100 · ⏱️ 21.10.2026):
+- [GitHub](https://github.com/materialyzeai/matgl) (👨‍💻 30 · 🔀 120 · 📦 110 · ⏱️ 07.12.2026):
 
 	```
 	git clone https://github.com/materialyzeai/matgl
 	```
-- [PyPi](https://pypi.org/project/matgl) (📥 29K / month):
+- [PyPi](https://pypi.org/project/matgl) (📥 94K / month):
 	```
 	pip install matgl
 	```
 </details>
-<details><summary><b><a href="https://github.com/orbital-materials/orb-models">Orb</a></b> (🥈22 ·  ⭐ 620) - ORB v2 and v3 models trained on MPtrj, Alexandria and OMat24. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code>weights: Apache-2.0</code> <code>PBE(+U)</code></summary>
+<details><summary><b><a href="https://github.com/facebookresearch/fairchem">fairchem</a></b> (🥇28 ·  ⭐ 2.4K) - eqV2, eSEN and UMA models trained on OMat24, OMol25, OC20 and related FAIR datasets. UMA weights are gated on Hugging.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>weights: custom (Meta)</code> <code>PBE(+U)</code> <code>ωB97M</code> <code>multi-head</code></summary>
 
-- [GitHub](https://github.com/orbital-materials/orb-models) (👨‍💻 17 · 🔀 89 · 📦 49 · 📋 82 - 10% open · ⏱️ 26.09.2026):
+- [GitHub](https://github.com/facebookresearch/fairchem) (👨‍💻 82 · 🔀 520 · 📦 4 · 📋 640 - 2% open · ⏱️ 04.12.2026):
 
 	```
-	git clone https://github.com/orbital-materials/orb-models
+	git clone https://github.com/facebookresearch/fairchem
 	```
-- [PyPi](https://pypi.org/project/orb-models) (📥 13K / month):
+- [PyPi](https://pypi.org/project/fairchem-core) (📥 56K / month):
 	```
-	pip install orb-models
+	pip install fairchem-core
 	```
 </details>
-<details><summary><b><a href="https://github.com/microsoft/mattersim">MatterSim</a></b> (🥈22 ·  ⭐ 610) - MatterSim: A deep learning atomistic model across elements, temperatures and pressures. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>weights: MIT</code> <code>PBE(+U)</code></summary>
+<details><summary><b><a href="https://github.com/mir-group/nequip">NequIP</a></b> (🥈27 ·  ⭐ 980) - Code and the Nequip-MP-L, -OAM-L and -OAM-XL foundation models. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>weights: CC-BY-4.0</code> <code>PBE(+U)</code></summary>
 
-- [GitHub](https://github.com/microsoft/mattersim) (👨‍💻 27 · 🔀 97 · 📥 46 · 📋 48 - 10% open · ⏱️ 21.10.2026):
+- [GitHub](https://github.com/mir-group/nequip) (👨‍💻 48 · 🔀 220 · 📦 69 · 📋 130 - 3% open · ⏱️ 16.11.2026):
 
 	```
-	git clone https://github.com/microsoft/mattersim
+	git clone https://github.com/mir-group/nequip
 	```
-- [PyPi](https://pypi.org/project/mattersim) (📥 24K / month):
+- [PyPi](https://pypi.org/project/nequip) (📥 6.1K / month):
 	```
-	pip install mattersim
+	pip install nequip
 	```
 </details>
-<details><summary><b><a href="https://github.com/lab-cosmo/upet">UPET</a></b> (🥈22 ·  ⭐ 240) - PET-MAD (PBEsol in v1.0, r2SCAN from v1.5) and PET-OAM-XL. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code>weights: BSD-3</code> <code>PBE(+U)</code> <code>PBEsol</code> <code>r2SCAN</code></summary>
+<details><summary><b><a href="https://github.com/MDIL-SNU/SevenNet">SevenNet</a></b> (🥈24 ·  ⭐ 280 · 📈) - SevenNet-l3i5 (GPL-3.0) and the multi-fidelity SevenNet-Omni (MIT). <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>weights: MIT</code> <code>weights: GPL-3.0</code> <code>PBE(+U)</code> <code>multi-head</code></summary>
 
-- [GitHub](https://github.com/lab-cosmo/upet) (👨‍💻 19 · 🔀 26 · 📥 120 · 📦 15 · 📋 25 - 4% open · ⏱️ 02.10.2026):
-
-	```
-	git clone https://github.com/lab-cosmo/upet
-	```
-- [PyPi](https://pypi.org/project/upet) (📥 2.9K / month):
-	```
-	pip install upet
-	```
-</details>
-<details><summary><b><a href="https://github.com/isayevlab/aimnetcentral">AIMNet2</a></b> (🥈22 ·  ⭐ 120) - Neutral and charged molecules, 14 elements, wB97M-D3(BJ). <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>weights: MIT</code> <code>ωB97M</code> <code>molecules</code></summary>
-
-- [GitHub](https://github.com/isayevlab/aimnetcentral) (👨‍💻 7 · 🔀 34 · 📦 16 · 📋 27 - 18% open · ⏱️ 14.10.2026):
-
-	```
-	git clone https://github.com/isayevlab/aimnetcentral
-	```
-- [PyPi](https://pypi.org/project/aimnet) (📥 4.7K / month):
-	```
-	pip install aimnet
-	```
-</details>
-<details><summary><b><a href="https://github.com/CederGroupHub/chgnet">CHGNet</a></b> (🥈21 ·  ⭐ 410) - Charge-informed graph network trained on MPtrj. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code>weights: BSD-3</code> <code>PBE(+U)</code></summary>
-
-- [GitHub](https://github.com/CederGroupHub/chgnet) (👨‍💻 14 · 🔀 100 · 📦 83 · 📋 78 - 5% open · ⏱️ 15.09.2026):
-
-	```
-	git clone https://github.com/CederGroupHub/chgnet
-	```
-- [PyPi](https://pypi.org/project/chgnet) (📥 26K / month):
-	```
-	pip install chgnet
-	```
-</details>
-<details><summary><b><a href="https://github.com/MDIL-SNU/SevenNet">SevenNet</a></b> (🥈21 ·  ⭐ 280) - SevenNet-l3i5 (GPL-3.0) and the multi-fidelity SevenNet-Omni (MIT). <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>weights: MIT</code> <code>weights: GPL-3.0</code> <code>PBE(+U)</code> <code>multi-head</code></summary>
-
-- [GitHub](https://github.com/MDIL-SNU/SevenNet) (👨‍💻 22 · 🔀 57 · 📥 46K · 📋 99 - 18% open · ⏱️ 06.10.2026):
+- [GitHub](https://github.com/MDIL-SNU/SevenNet) (👨‍💻 25 · 🔀 61 · 📥 59K · 📋 100 - 15% open · ⏱️ 08.12.2026):
 
 	```
 	git clone https://github.com/MDIL-SNU/SevenNet
 	```
-- [PyPi](https://pypi.org/project/sevenn) (📥 16K / month):
+- [PyPi](https://pypi.org/project/sevenn) (📥 70K / month):
 	```
 	pip install sevenn
 	```
 </details>
-<details><summary><b><a href="https://github.com/mir-group/allegro">Allegro</a></b> (🥉20 ·  ⭐ 500) - Strictly local equivariant potentials; Allegro-MP-L and -OAM-L foundation models. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>weights: CC-BY-4.0</code> <code>PBE(+U)</code></summary>
+<details><summary><b><a href="https://github.com/CederGroupHub/chgnet">CHGNet</a></b> (🥈23 ·  ⭐ 410) - Charge-informed graph network trained on MPtrj. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code>weights: BSD-3</code> <code>PBE(+U)</code></summary>
 
-- [GitHub](https://github.com/mir-group/allegro) (👨‍💻 10 · 🔀 75 · 📦 5 · 📋 51 - 1% open · ⏱️ 28.05.2026):
+- [GitHub](https://github.com/CederGroupHub/chgnet) (👨‍💻 17 · 🔀 100 · 📦 88 · 📋 80 - 5% open · ⏱️ 29.11.2026):
+
+	```
+	git clone https://github.com/CederGroupHub/chgnet
+	```
+- [PyPi](https://pypi.org/project/chgnet) (📥 79K / month):
+	```
+	pip install chgnet
+	```
+</details>
+<details><summary><b><a href="https://github.com/microsoft/mattersim">MatterSim</a></b> (🥈22 ·  ⭐ 620) - MatterSim: A deep learning atomistic model across elements, temperatures and pressures. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>weights: MIT</code> <code>PBE(+U)</code></summary>
+
+- [GitHub](https://github.com/microsoft/mattersim) (👨‍💻 31 · 🔀 100 · 📥 69 · 📋 49 - 10% open · ⏱️ 04.12.2026):
+
+	```
+	git clone https://github.com/microsoft/mattersim
+	```
+- [PyPi](https://pypi.org/project/mattersim) (📥 49K / month):
+	```
+	pip install mattersim
+	```
+</details>
+<details><summary><b><a href="https://github.com/lab-cosmo/upet">UPET</a></b> (🥈22 ·  ⭐ 250) - PET-MAD (PBEsol in v1.0, r2SCAN from v1.5) and PET-OAM-XL. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code>weights: BSD-3</code> <code>PBE(+U)</code> <code>PBEsol</code> <code>r2SCAN</code></summary>
+
+- [GitHub](https://github.com/lab-cosmo/upet) (👨‍💻 21 · 🔀 27 · 📥 120 · 📦 22 · 📋 26 - 7% open · ⏱️ 15.11.2026):
+
+	```
+	git clone https://github.com/lab-cosmo/upet
+	```
+- [PyPi](https://pypi.org/project/upet) (📥 3.9K / month):
+	```
+	pip install upet
+	```
+</details>
+<details><summary><b><a href="https://github.com/isayevlab/aimnetcentral">AIMNet2</a></b> (🥈22 ·  ⭐ 130) - Neutral and charged molecules, 14 elements, wB97M-D3(BJ). <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>weights: MIT</code> <code>ωB97M</code> <code>molecules</code></summary>
+
+- [GitHub](https://github.com/isayevlab/aimnetcentral) (👨‍💻 8 · 🔀 36 · 📦 23 · 📋 34 - 20% open · ⏱️ 22.11.2026):
+
+	```
+	git clone https://github.com/isayevlab/aimnetcentral
+	```
+- [PyPi](https://pypi.org/project/aimnet) (📥 7K / month):
+	```
+	pip install aimnet
+	```
+</details>
+<details><summary><b><a href="https://github.com/orbital-materials/orb-models">Orb</a></b> (🥈21 ·  ⭐ 630 · 📉) - ORB v2 and v3 models trained on MPtrj, Alexandria and OMat24. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code> <code>weights: Apache-2.0</code> <code>PBE(+U)</code></summary>
+
+- [GitHub](https://github.com/orbital-materials/orb-models) (👨‍💻 18 · 🔀 91 · 📦 57 · 📋 84 - 13% open · ⏱️ 09.11.2026):
+
+	```
+	git clone https://github.com/orbital-materials/orb-models
+	```
+- [PyPi](https://pypi.org/project/orb-models) (📥 16K / month):
+	```
+	pip install orb-models
+	```
+</details>
+<details><summary><b><a href="https://github.com/mir-group/allegro">Allegro</a></b> (🥉19 ·  ⭐ 510 · 💤) - Strictly local equivariant potentials; Allegro-MP-L and -OAM-L foundation models. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>weights: CC-BY-4.0</code> <code>PBE(+U)</code></summary>
+
+- [GitHub](https://github.com/mir-group/allegro) (👨‍💻 10 · 🔀 75 · 📦 9 · 📋 51 - 1% open · ⏱️ 28.05.2026):
 
 	```
 	git clone https://github.com/mir-group/allegro
 	```
-- [PyPi](https://pypi.org/project/nequip-allegro) (📥 1.2K / month):
+- [PyPi](https://pypi.org/project/nequip-allegro) (📥 2.4K / month):
 	```
 	pip install nequip-allegro
 	```
 </details>
-<details><summary><b><a href="https://github.com/ACEsuit/mace-foundations">MACE foundation models</a></b> (🥉17 ·  ⭐ 320) - MACE-MP-0 and MACE-MPA-0 (MIT); MACE-OMAT-0, MACE-MATPES-PBE-0 / -r2SCAN-0, MACE-OMOL-0 and the multi-head MACE-MH-1.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>weights: MIT</code> <a href="https://github.com/gabor1/ASL"><code>weights: ASL (non-commercial)</code></a> <code>PBE(+U)</code> <code>r2SCAN</code> <code>ωB97M</code> <code>multi-head</code></summary>
+<details><summary><b><a href="https://github.com/general-molecular-simulations/so3lr">SO3LR</a></b> (🥉19 ·  ⭐ 310 · 📈) - SO3krates with explicit long-range electrostatics and dispersion, trained at PBE0+MBD. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>weights: MIT</code> <code>PBE0+MBD</code> <code>molecules</code></summary>
 
-- [GitHub](https://github.com/ACEsuit/mace-foundations) (👨‍💻 6 · 🔀 32 · 📥 830K · 📋 45 - 22% open · ⏱️ 26.08.2026):
+- [GitHub](https://github.com/general-molecular-simulations/so3lr) (👨‍💻 14 · 🔀 47 · 📋 31 - 25% open · ⏱️ 09.12.2026):
+
+	```
+	git clone https://github.com/general-molecular-simulations/so3lr
+	```
+</details>
+<details><summary><b><a href="https://github.com/ACEsuit/mace-foundations">MACE foundation models</a></b> (🥉17 ·  ⭐ 330) - MACE-MP-0 and MACE-MPA-0 (MIT); MACE-OMAT-0, MACE-MATPES-PBE-0 / -r2SCAN-0, MACE-OMOL-0 and the multi-head MACE-MH-1.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>weights: MIT</code> <a href="https://github.com/gabor1/ASL"><code>weights: ASL (non-commercial)</code></a> <code>PBE(+U)</code> <code>r2SCAN</code> <code>ωB97M</code> <code>multi-head</code></summary>
+
+- [GitHub](https://github.com/ACEsuit/mace-foundations) (👨‍💻 6 · 🔀 32 · 📥 1.1M · 📋 47 - 25% open · ⏱️ 26.08.2026):
 
 	```
 	git clone https://github.com/ACEsuit/mace-foundations
 	```
-- [PyPi](https://pypi.org/project/mace-torch) (📥 76K / month):
+- [PyPi](https://pypi.org/project/mace-torch) (📥 170K / month):
 	```
 	pip install mace-torch
 	```
 </details>
-<details><summary><b><a href="https://github.com/xvzemin/tace">TACE</a></b> (🥉17 ·  ⭐ 74) - Tensor Atomic/Edge Cluster Expansion. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>weights: CC-BY-4.0</code> <code>PBE(+U)</code></summary>
+<details><summary><b><a href="https://github.com/atomicarchitects/nequix">Nequix</a></b> (🥉16 ·  ⭐ 81) - [ICML26] Phonon fine-tuning (PFT) and [NeurIPS25 AI4Mat] Nequix: Training a foundation model for materials on a budget. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>weights: CC-BY-4.0</code> <code>PBE(+U)</code></summary>
 
-- [GitHub](https://github.com/xvzemin/tace) (🔀 7 · ⏱️ 20.10.2026):
+- [GitHub](https://github.com/atomicarchitects/nequix) (👨‍💻 6 · 🔀 17 · 📋 5 - 40% open · ⏱️ 19.11.2026):
+
+	```
+	git clone https://github.com/atomicarchitects/nequix
+	```
+- [PyPi](https://pypi.org/project/nequix) (📥 30K / month):
+	```
+	pip install nequix
+	```
+</details>
+<details><summary><b><a href="https://github.com/xvzemin/tace">TACE</a></b> (🥉16 ·  ⭐ 77) - Tensor Atomic/Edge Cluster Expansion. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>weights: CC-BY-4.0</code> <code>PBE(+U)</code></summary>
+
+- [GitHub](https://github.com/xvzemin/tace) (👨‍💻 2 · 🔀 7 · ⏱️ 08.12.2026):
 
 	```
 	git clone https://github.com/xvzemin/tace
 	```
-- [PyPi](https://pypi.org/project/tace) (📥 280 / month):
+- [PyPi](https://pypi.org/project/tace) (📥 220 / month):
 	```
 	pip install tace
 	```
 </details>
 <details><summary><b><a href="https://github.com/ICAMS/grace-tensorpotential">GRACE</a></b> (🥉15 ·  ⭐ 110) - GRACE-1L and 2L/3L models trained on MPtrj and OMat24. <code><a href="https://github.com/ICAMS/grace-tensorpotential/blob/HEAD/LICENSE.md">Custom</a></code> <a href="https://github.com/gabor1/ASL"><code>weights: ASL (non-commercial)</code></a> <code>PBE(+U)</code></summary>
 
-- [GitHub](https://github.com/ICAMS/grace-tensorpotential) (👨‍💻 5 · 🔀 20 · 📦 17 · 📋 21 - 66% open · ⏱️ 17.10.2026):
+- [GitHub](https://github.com/ICAMS/grace-tensorpotential) (👨‍💻 5 · 🔀 19 · 📦 20 · 📋 23 - 60% open · ⏱️ 01.12.2026):
 
 	```
 	git clone https://github.com/ICAMS/grace-tensorpotential
 	```
-- [PyPi](https://pypi.org/project/tensorpotential) (📥 1.8K / month):
+- [PyPi](https://pypi.org/project/tensorpotential) (📥 4.5K / month):
 	```
 	pip install tensorpotential
 	```
 </details>
-<details><summary><b><a href="https://github.com/atomicarchitects/nequix">Nequix</a></b> (🥉15 ·  ⭐ 80) - [ICML26] Phonon fine-tuning (PFT) and [NeurIPS25 AI4Mat] Nequix: Training a foundation model for materials on a budget. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>weights: CC-BY-4.0</code> <code>PBE(+U)</code></summary>
+<details><summary><b><a href="https://github.com/HPC-AI-Team/MatRIS">MatRIS</a></b> (🥉14 ·  ⭐ 48) - This repository contains the official PyTorch implementation of MatRIS. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code>weights: BSD-3</code> <code>PBE(+U)</code></summary>
 
-- [GitHub](https://github.com/atomicarchitects/nequix) (👨‍💻 5 · 🔀 16 · 📋 5 - 40% open · ⏱️ 02.04.2026):
-
-	```
-	git clone https://github.com/atomicarchitects/nequix
-	```
-- [PyPi](https://pypi.org/project/nequix) (📥 52K / month):
-	```
-	pip install nequix
-	```
-</details>
-<details><summary><b><a href="https://github.com/general-molecular-simulations/so3lr">SO3LR</a></b> (🥉13 ·  ⭐ 240) - SO3krates with explicit long-range electrostatics and dispersion, trained at PBE0+MBD. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>weights: MIT</code> <code>PBE0+MBD</code> <code>molecules</code></summary>
-
-- [GitHub](https://github.com/general-molecular-simulations/so3lr) (👨‍💻 7 · 🔀 33 · 📋 24 - 54% open · ⏱️ 17.04.2026):
-
-	```
-	git clone https://github.com/general-molecular-simulations/so3lr
-	```
-</details>
-<details><summary><b><a href="https://github.com/HPC-AI-Team/MatRIS">MatRIS</a></b> (🥉13 ·  ⭐ 45) - This repository contains the official PyTorch implementation of MatRIS. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code>weights: BSD-3</code> <code>PBE(+U)</code></summary>
-
-- [GitHub](https://github.com/HPC-AI-Team/MatRIS) (👨‍💻 4 · 🔀 7 · 📥 180 · 📋 4 - 25% open · ⏱️ 03.10.2026):
+- [GitHub](https://github.com/HPC-AI-Team/MatRIS) (👨‍💻 4 · 🔀 7 · 📥 530 · 📋 4 - 25% open · ⏱️ 23.11.2026):
 
 	```
 	git clone https://github.com/HPC-AI-Team/MatRIS
 	```
-- [PyPi](https://pypi.org/project/matris) (📥 300 / month):
+- [PyPi](https://pypi.org/project/matris) (📥 110 / month):
 	```
 	pip install matris
 	```
 </details>
-<details><summary><b><a href="https://github.com/myung-group/BAM-torch">BAM</a></b> (🥉11 ·  ⭐ 6) - BAM-MP-DeNS, trained on MPtrj. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>weights: MIT</code> <code>PBE(+U)</code></summary>
+<details><summary><b><a href="https://github.com/myung-group/BAM-torch">BAM</a></b> (🥉12 ·  ⭐ 7) - BAM-MP-DeNS, trained on MPtrj. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>weights: MIT</code> <code>PBE(+U)</code></summary>
 
-- [GitHub](https://github.com/myung-group/BAM-torch) (👨‍💻 12 · 🔀 6 · ⏱️ 20.10.2026):
+- [GitHub](https://github.com/myung-group/BAM-torch) (👨‍💻 12 · 🔀 5 · ⏱️ 02.12.2026):
 
 	```
 	git clone https://github.com/myung-group/BAM-torch
 	```
 </details>
-<details><summary><b><a href="https://github.com/zmyybc/AlphaNet">AlphaNet</a></b> (🥉9 ·  ⭐ 120) - A Local Frame-based Atomistic Potential. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code> <code>weights: GPL-3.0</code> <code>PBE(+U)</code></summary>
+<details><summary><b><a href="https://github.com/zmyybc/AlphaNet">AlphaNet</a></b> (🥉10 ·  ⭐ 120) - A Local Frame-based Atomistic Potential. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code> <code>weights: GPL-3.0</code> <code>PBE(+U)</code></summary>
 
-- [GitHub](https://github.com/zmyybc/AlphaNet) (👨‍💻 3 · 🔀 30 · 📋 6 - 16% open · ⏱️ 26.07.2026):
+- [GitHub](https://github.com/zmyybc/AlphaNet) (👨‍💻 4 · 🔀 31 · ⏱️ 01.12.2026):
 
 	```
 	git clone https://github.com/zmyybc/AlphaNet
 	```
 </details>
-<details><summary><b><a href="https://github.com/rowansci/egret-public">Egret-1</a></b> (🥉8 ·  ⭐ 81 · 💤) - Bioorganic and main-group molecules, wB97M-D3(BJ)/def2-TZVPPD. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>weights: MIT</code> <code>ωB97M</code> <code>molecules</code></summary>
+<details><summary><b><a href="https://github.com/rowansci/egret-public">Egret-1</a></b> (🥉8 ·  ⭐ 82 · 💤) - Bioorganic and main-group molecules, wB97M-D3(BJ)/def2-TZVPPD. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>weights: MIT</code> <code>ωB97M</code> <code>molecules</code></summary>
 
-- [GitHub](https://github.com/rowansci/egret-public) (👨‍💻 3 · 🔀 7 · ⏱️ 15.12.2025):
+- [GitHub](https://github.com/rowansci/egret-public) (👨‍💻 3 · 🔀 7 · 📋 6 - 16% open · ⏱️ 15.12.2025):
 
 	```
 	git clone https://github.com/rowansci/egret-public
 	```
 </details>
-<details><summary><b><a href="https://github.com/atomicarchitects/equiformer_v3">EquiformerV3</a></b> (🥉6 ·  ⭐ 130 · 🐣) - EquiformerV3: Scaling Efficient, Expressive, and General SE(3)-Equivariant Graph Attention Transformers. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>weights: MIT</code> <code>PBE(+U)</code></summary>
+<details><summary><b><a href="https://github.com/atomicarchitects/equiformer_v3">EquiformerV3</a></b> (🥉6 ·  ⭐ 130 · 💤) - EquiformerV3: Scaling Efficient, Expressive, and General SE(3)-Equivariant Graph Attention Transformers. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>weights: MIT</code> <code>PBE(+U)</code></summary>
 
-- [GitHub](https://github.com/atomicarchitects/equiformer_v3) (🔀 21 · 📋 6 - 66% open · ⏱️ 17.04.2026):
+- [GitHub](https://github.com/atomicarchitects/equiformer_v3) (🔀 23 · 📋 6 - 66% open · ⏱️ 17.04.2026):
 
 	```
 	git clone https://github.com/atomicarchitects/equiformer_v3
 	```
 </details>
-<details><summary><b><a href="https://github.com/kairosmaterial/prophet">Prophet</a></b> (🥉6 ·  ⭐ 57 · 🐣) - Atomistic foundation models for materials simulation and discovery. Research previews from Kairos Materials. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>weights: CC-BY-4.0</code> <code>PBE(+U)</code></summary>
+<details><summary><b><a href="https://github.com/kairosmaterial/prophet">Prophet</a></b> (🥉6 ·  ⭐ 65 · 🐣) - Atomistic foundation models for materials simulation and discovery. Research previews from Kairos Materials. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>weights: CC-BY-4.0</code> <code>PBE(+U)</code></summary>
 
-- [GitHub](https://github.com/kairosmaterial/prophet) (🔀 2 · ⏱️ 02.10.2026):
+- [GitHub](https://github.com/kairosmaterial/prophet) (🔀 1 · ⏱️ 02.10.2026):
 
 	```
 	git clone https://github.com/kairosmaterial/prophet
 	```
 </details>
-<details><summary><b><a href="https://github.com/SamsungDS/GGNN">EquFlash</a></b> (🥉3 ·  ⭐ 22 · 🐣) - EquFlash and EquFlashV2. The repository LICENSE.md is CC BY-NC-SA 4.0. <code><a href="https://tldrlegal.com/search?q=CC-BY-NC-SA-4.0">CC-BY-NC-SA-4.0</a></code> <code>weights: CC-BY-NC-SA-4.0</code> <code>PBE(+U)</code></summary>
+<details><summary><b><a href="https://github.com/SamsungDS/GGNN">EquFlash</a></b> (🥉4 ·  ⭐ 22 · 🐣) - EquFlash and EquFlashV2. The repository LICENSE.md is CC BY-NC-SA 4.0. <code><a href="https://tldrlegal.com/search?q=CC-BY-NC-SA-4.0">CC-BY-NC-SA-4.0</a></code> <code>weights: CC-BY-NC-SA-4.0</code> <code>PBE(+U)</code></summary>
 
 - [GitHub](https://github.com/SamsungDS/GGNN) (👨‍💻 2 · 🔀 3 · 📋 2 - 50% open · ⏱️ 03.07.2026):
 
@@ -303,7 +303,7 @@ _Pretrained interatomic potentials meant to be used across most of the periodic 
 <details><summary>Show 2 hidden projects...</summary>
 
 - <b><a href="https://github.com/yzchen08/eqnorm">Eqnorm</a></b> (🥉6 ·  ⭐ 14 · 💀) - generalized machine learning potential eqnorm. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>weights: MIT</code> <code>PBE(+U)</code>
-- <b><a href="https://github.com/ACEsuit/mace-off">MACE-OFF</a></b> (🥉5 ·  ⭐ 77 · 💀) - MACE-OFF23 and OFF24 for neutral organic molecules, trained on SPICE at wB97M-D3(BJ)/def2-TZVPPD. <code><a href="https://github.com/ACEsuit/mace-off/blob/HEAD/LICENSE.md">Custom</a></code> <a href="https://github.com/gabor1/ASL"><code>weights: ASL (non-commercial)</code></a> <code>ωB97M</code> <code>molecules</code>
+- <b><a href="https://github.com/ACEsuit/mace-off">MACE-OFF</a></b> (🥉5 ·  ⭐ 84 · 💀) - MACE-OFF23 and OFF24 for neutral organic molecules, trained on SPICE at wB97M-D3(BJ)/def2-TZVPPD. <code><a href="https://github.com/ACEsuit/mace-off/blob/HEAD/LICENSE.md">Custom</a></code> <a href="https://github.com/gabor1/ASL"><code>weights: ASL (non-commercial)</code></a> <code>ωB97M</code> <code>molecules</code>
 </details>
 <br>
 
@@ -313,105 +313,117 @@ _Pretrained interatomic potentials meant to be used across most of the periodic 
 
 _Codes for building and training machine-learned interatomic potentials._
 
-<details><summary><b><a href="https://github.com/ACEsuit/mace">MACE</a></b> (🥇29 ·  ⭐ 1.4K) - MACE - Fast and accurate machine learning interatomic potentials with higher order equivariant message passing. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/ACEsuit/mace">MACE</a></b> (🥇29 ·  ⭐ 1.5K) - MACE - Fast and accurate machine learning interatomic potentials with higher order equivariant message passing. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/ACEsuit/mace) (👨‍💻 83 · 🔀 480 · 📋 690 - 28% open · ⏱️ 15.10.2026):
+- [GitHub](https://github.com/ACEsuit/mace) (👨‍💻 100 · 🔀 500 · 📋 710 - 24% open · ⏱️ 10.12.2026):
 
 	```
 	git clone https://github.com/ACEsuit/mace
 	```
-- [PyPi](https://pypi.org/project/mace-torch) (📥 76K / month):
+- [PyPi](https://pypi.org/project/mace-torch) (📥 170K / month):
 	```
 	pip install mace-torch
 	```
 </details>
-<details><summary><b><a href="https://github.com/aiqm/torchani">TorchANI</a></b> (🥇25 ·  ⭐ 560) - TorchANI 2.0 is an open-source library that supports training, development, and research of ANI-style neural network.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/aiqm/torchani">TorchANI</a></b> (🥇26 ·  ⭐ 570) - TorchANI 2.0 is an open-source library that supports training, development, and research of ANI-style neural network.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/aiqm/torchani) (👨‍💻 19 · 🔀 140 · 📦 87 · 📋 180 - 1% open · ⏱️ 06.09.2026):
+- [GitHub](https://github.com/aiqm/torchani) (👨‍💻 21 · 🔀 140 · 📦 91 · 📋 180 - 0% open · ⏱️ 04.12.2026):
 
 	```
 	git clone https://github.com/aiqm/torchani
 	```
-- [PyPi](https://pypi.org/project/torchani) (📥 4.5K / month):
+- [PyPi](https://pypi.org/project/torchani) (📥 6.8K / month):
 	```
 	pip install torchani
 	```
 </details>
-<details><summary><b><a href="https://github.com/metatensor/metatrain">metatrain</a></b> (🥈24 ·  ⭐ 82) - Train, fine-tune, and manipulate machine learning models for atomistic systems. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/metatensor/metatrain">metatrain</a></b> (🥈24 ·  ⭐ 86) - Train, fine-tune, and manipulate machine learning models for atomistic systems. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/metatensor/metatrain) (👨‍💻 38 · 🔀 40 · 📥 120 · 📦 19 · 📋 310 - 25% open · ⏱️ 22.10.2026):
+- [GitHub](https://github.com/metatensor/metatrain) (👨‍💻 41 · 🔀 48 · 📥 130 · 📦 22 · 📋 320 - 26% open · ⏱️ 10.12.2026):
 
 	```
 	git clone https://github.com/metatensor/metatrain
 	```
-- [PyPi](https://pypi.org/project/metatrain) (📥 4.3K / month):
+- [PyPi](https://pypi.org/project/metatrain) (📥 5.1K / month):
 	```
 	pip install metatrain
 	```
 </details>
-<details><summary><b><a href="https://github.com/torchmd/torchmd-net">TorchMD-NET</a></b> (🥈18 ·  ⭐ 480) - Training neural network potentials. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/torchmd/torchmd-net">TorchMD-NET</a></b> (🥈19 ·  ⭐ 480) - Training neural network potentials. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/torchmd/torchmd-net) (👨‍💻 20 · 🔀 96 · 📥 240 · 📋 120 - 26% open · ⏱️ 19.10.2026):
+- [GitHub](https://github.com/torchmd/torchmd-net) (👨‍💻 20 · 🔀 99 · 📥 250 · 📋 130 - 27% open · ⏱️ 19.10.2026):
 
 	```
 	git clone https://github.com/torchmd/torchmd-net
 	```
-- [PyPi](https://pypi.org/project/torchmd-net) (📥 610 / month):
+- [PyPi](https://pypi.org/project/torchmd-net) (📥 1.4K / month):
 	```
 	pip install torchmd-net
 	```
 </details>
-<details><summary><b><a href="https://github.com/vldgroup/graph-pes">graph-pes</a></b> (🥈16 ·  ⭐ 130) - train and use graph-based ML models of potential energy surfaces. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/ICAMS/python-ace">pacemaker</a></b> (🥈17 ·  ⭐ 120) - Fitting of atomic cluster expansion (ACE) potentials. <code><a href="https://github.com/ICAMS/python-ace/blob/HEAD/LICENSE.md">Custom</a></code></summary>
 
-- [GitHub](https://github.com/vldgroup/graph-pes) (👨‍💻 8 · 🔀 16 · 📦 3 · 📋 20 - 30% open · ⏱️ 22.09.2026):
-
-	```
-	git clone https://github.com/vldgroup/graph-pes
-	```
-- [PyPi](https://pypi.org/project/graph-pes) (📥 1.1K / month):
-	```
-	pip install graph-pes
-	```
-</details>
-<details><summary><b><a href="https://github.com/ICAMS/python-ace">pacemaker</a></b> (🥈16 ·  ⭐ 120) - Fitting of atomic cluster expansion (ACE) potentials. <code><a href="https://github.com/ICAMS/python-ace/blob/HEAD/LICENSE.md">Custom</a></code></summary>
-
-- [GitHub](https://github.com/ICAMS/python-ace) (👨‍💻 9 · 🔀 27 · 📋 70 - 41% open · ⏱️ 04.09.2026):
+- [GitHub](https://github.com/ICAMS/python-ace) (👨‍💻 9 · 🔀 29 · 📦 4 · 📋 71 - 42% open · ⏱️ 31.10.2026):
 
 	```
 	git clone https://github.com/ICAMS/python-ace
 	```
-- [PyPi](https://pypi.org/project/python-ace) (📥 210 / month):
+- [PyPi](https://pypi.org/project/python-ace) (📥 1.1K / month):
 	```
 	pip install python-ace
 	```
 </details>
-<details><summary><b><a href="https://github.com/openkim/kliff">KLIFF</a></b> (🥈16 ·  ⭐ 40 · 💤) - KIM-based Learning-Integrated Fitting Framework for interatomic potentials. <code><a href="https://tldrlegal.com/search?q=LGPL-2.1">LGPL-2.1</a></code></summary>
+<details><summary><b><a href="https://github.com/apax-hub/apax">apax</a></b> (🥈17 ·  ⭐ 39) - A flexible and performant framework for training machine learning potentials. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/openkim/kliff) (👨‍💻 14 · 🔀 21 · 📦 4 · 📋 51 - 35% open · ⏱️ 28.02.2026):
-
-	```
-	git clone https://github.com/openkim/kliff
-	```
-- [PyPi](https://pypi.org/project/kliff) (📥 82 / month):
-	```
-	pip install kliff
-	```
-</details>
-<details><summary><b><a href="https://github.com/apax-hub/apax">apax</a></b> (🥈16 ·  ⭐ 38) - A flexible and performant framework for training machine learning potentials. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
-
-- [GitHub](https://github.com/apax-hub/apax) (👨‍💻 11 · 🔀 8 · 📦 7 · 📋 180 - 15% open · ⏱️ 01.06.2026):
+- [GitHub](https://github.com/apax-hub/apax) (👨‍💻 11 · 🔀 9 · 📦 7 · 📋 180 - 16% open · ⏱️ 01.06.2026):
 
 	```
 	git clone https://github.com/apax-hub/apax
 	```
-- [PyPi](https://pypi.org/project/apax) (📥 130 / month):
+- [PyPi](https://pypi.org/project/apax) (📥 190 / month):
 	```
 	pip install apax
 	```
 </details>
-<details><summary><b><a href="https://github.com/Teoroo-CMC/PiNN">PiNN</a></b> (🥉15 ·  ⭐ 130) - A Python library for building atomic neural networks. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/uf3/uf3">UF3</a></b> (🥉16 ·  ⭐ 77) - UF3: a python library for generating ultra-fast interatomic potentials. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/Teoroo-CMC/PiNN) (👨‍💻 9 · 🔀 41 · ⏱️ 17.09.2026):
+- [GitHub](https://github.com/uf3/uf3) (👨‍💻 11 · 🔀 31 · 📦 3 · 📋 50 - 34% open · ⏱️ 23.10.2026):
+
+	```
+	git clone https://github.com/uf3/uf3
+	```
+- [PyPi](https://pypi.org/project/uf3) (📥 270 / month):
+	```
+	pip install uf3
+	```
+</details>
+<details><summary><b><a href="https://github.com/openkim/kliff">KLIFF</a></b> (🥉16 ·  ⭐ 41) - KIM-based Learning-Integrated Fitting Framework for interatomic potentials. <code><a href="https://tldrlegal.com/search?q=LGPL-2.1">LGPL-2.1</a></code></summary>
+
+- [GitHub](https://github.com/openkim/kliff) (👨‍💻 15 · 🔀 21 · 📦 4 · 📋 52 - 36% open · ⏱️ 29.10.2026):
+
+	```
+	git clone https://github.com/openkim/kliff
+	```
+- [PyPi](https://pypi.org/project/kliff) (📥 92 / month):
+	```
+	pip install kliff
+	```
+</details>
+<details><summary><b><a href="https://github.com/vldgroup/graph-pes">graph-pes</a></b> (🥉15 ·  ⭐ 130) - train and use graph-based ML models of potential energy surfaces. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+
+- [GitHub](https://github.com/vldgroup/graph-pes) (👨‍💻 8 · 🔀 17 · 📦 3 · 📋 20 - 30% open · ⏱️ 22.09.2026):
+
+	```
+	git clone https://github.com/vldgroup/graph-pes
+	```
+- [PyPi](https://pypi.org/project/graph-pes) (📥 400 / month):
+	```
+	pip install graph-pes
+	```
+</details>
+<details><summary><b><a href="https://github.com/Teoroo-CMC/PiNN">PiNN</a></b> (🥉14 ·  ⭐ 130) - A Python library for building atomic neural networks. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+
+- [GitHub](https://github.com/Teoroo-CMC/PiNN) (👨‍💻 9 · 🔀 41 · ⏱️ 03.12.2026):
 
 	```
 	git clone https://github.com/Teoroo-CMC/PiNN
@@ -419,7 +431,7 @@ _Codes for building and training machine-learned interatomic potentials._
 </details>
 <details><summary><b><a href="https://github.com/libAtoms/GAP">GAP</a></b> (🥉9 ·  ⭐ 49) - Gaussian approximation potentials. <code><a href="https://github.com/libAtoms/GAP/blob/HEAD/LICENSE.md">Custom</a></code></summary>
 
-- [GitHub](https://github.com/libAtoms/GAP) (👨‍💻 13 · 🔀 21 · ⏱️ 05.07.2026):
+- [GitHub](https://github.com/libAtoms/GAP) (👨‍💻 13 · 🔀 22 · ⏱️ 05.07.2026):
 
 	```
 	git clone https://github.com/libAtoms/GAP
@@ -431,9 +443,8 @@ _Codes for building and training machine-learned interatomic potentials._
 <details><summary><b><a href="https://gitlab.com/PANNAdevs/panna">PANNA</a></b> (🥉3) - Properties from artificial neural network architectures. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
 - _No project information available._</details>
-<details><summary>Show 3 hidden projects...</summary>
+<details><summary>Show 2 hidden projects...</summary>
 
-- <b><a href="https://github.com/uf3/uf3">UF3</a></b> (🥈16 ·  ⭐ 74 · 💀) - UF3: a python library for generating ultra-fast interatomic potentials. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
 - <b><a href="https://github.com/CompPhysVienna/n2p2">n2p2</a></b> (🥉14 ·  ⭐ 240 · 💀) - n2p2 - A Neural Network Potential Package. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
 - <b><a href="https://github.com/MaterSim/PyXtal_FF">PyXtal_FF</a></b> (🥉11 ·  ⭐ 93 · 💀) - Machine Learning Interatomic Potential Predictions. <code>Unlicensed</code>
 </details>
@@ -445,41 +456,41 @@ _Codes for building and training machine-learned interatomic potentials._
 
 _MD engines, plugins and calculators that run machine-learned potentials._
 
-<details><summary><b><a href="https://github.com/jax-md/jax-md">JAX MD</a></b> (🥇26 ·  ⭐ 1.5K) - Differentiable, Hardware Accelerated, Molecular Dynamics. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
+<details><summary><b><a href="https://github.com/jax-md/jax-md">JAX MD</a></b> (🥇27 ·  ⭐ 1.5K) - Differentiable, Hardware Accelerated, Molecular Dynamics. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/jax-md/jax-md) (👨‍💻 54 · 🔀 250 · 📦 100 · 📋 180 - 20% open · ⏱️ 18.08.2026):
+- [GitHub](https://github.com/jax-md/jax-md) (👨‍💻 56 · 🔀 250 · 📥 5 · 📦 100 · 📋 190 - 7% open · ⏱️ 26.10.2026):
 
 	```
 	git clone https://github.com/jax-md/jax-md
 	```
-- [PyPi](https://pypi.org/project/jax-md) (📥 23K / month):
+- [PyPi](https://pypi.org/project/jax-md) (📥 12K / month):
 	```
 	pip install jax-md
 	```
 </details>
-<details><summary><b><a href="https://github.com/materialyzeai/matcalc">MatCalc</a></b> (🥈25 ·  ⭐ 160) - A python library for calculating materials properties from the PES. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/materialyzeai/matcalc">MatCalc</a></b> (🥈26 ·  ⭐ 160) - A python library for calculating materials properties from the PES. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/materialyzeai/matcalc) (👨‍💻 24 · 🔀 38 · 📦 27 · 📋 45 - 2% open · ⏱️ 08.10.2026):
+- [GitHub](https://github.com/materialyzeai/matcalc) (👨‍💻 25 · 🔀 40 · 📦 28 · 📋 49 - 4% open · ⏱️ 11.12.2026):
 
 	```
 	git clone https://github.com/materialyzeai/matcalc
 	```
-- [PyPi](https://pypi.org/project/matcalc) (📥 9.7K / month):
+- [PyPi](https://pypi.org/project/matcalc) (📥 19K / month):
 	```
 	pip install matcalc
 	```
 </details>
-<details><summary><b><a href="https://github.com/brucefan1983/GPUMD">GPUMD</a></b> (🥈23 ·  ⭐ 860) - Graphics Processing Units Molecular Dynamics. <code><a href="https://github.com/brucefan1983/GPUMD/blob/HEAD/LICENSES">Custom</a></code></summary>
+<details><summary><b><a href="https://github.com/brucefan1983/GPUMD">GPUMD</a></b> (🥈25 ·  ⭐ 880 · 📈) - Graphics Processing Units Molecular Dynamics. <code><a href="https://github.com/brucefan1983/GPUMD/blob/HEAD/LICENSES">Custom</a></code></summary>
 
-- [GitHub](https://github.com/brucefan1983/GPUMD) (👨‍💻 70 · 🔀 210 · 📋 290 - 5% open · ⏱️ 21.10.2026):
+- [GitHub](https://github.com/brucefan1983/GPUMD) (👨‍💻 83 · 🔀 220 · ⏱️ 11.12.2026):
 
 	```
 	git clone https://github.com/brucefan1983/GPUMD
 	```
 </details>
-<details><summary><b><a href="https://github.com/TorchSim/torch-sim">TorchSim</a></b> (🥈23 ·  ⭐ 500) - Torch-native, batchable, atomistic simulations. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/TorchSim/torch-sim">TorchSim</a></b> (🥈24 ·  ⭐ 520) - Torch-native, batchable, atomistic simulations. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/TorchSim/torch-sim) (👨‍💻 39 · 🔀 110 · 📋 180 - 10% open · ⏱️ 22.10.2026):
+- [GitHub](https://github.com/TorchSim/torch-sim) (👨‍💻 48 · 🔀 120 · 📋 190 - 7% open · ⏱️ 10.12.2026):
 
 	```
 	git clone https://github.com/TorchSim/torch-sim
@@ -489,29 +500,29 @@ _MD engines, plugins and calculators that run machine-learned potentials._
 	pip install torch-sim-atomistic
 	```
 </details>
-<details><summary><b><a href="https://github.com/stfc/janus-core">janus-core</a></b> (🥉21 ·  ⭐ 51) - Tools for machine learnt interatomic potentials. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+<details><summary><b><a href="https://github.com/stfc/janus-core">janus-core</a></b> (🥉21 ·  ⭐ 53) - Tools for machine learnt interatomic potentials. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
 
-- [GitHub](https://github.com/stfc/janus-core) (👨‍💻 11 · 🔀 18 · 📥 280 · 📦 19 · 📋 310 - 15% open · ⏱️ 02.10.2026):
+- [GitHub](https://github.com/stfc/janus-core) (👨‍💻 12 · 🔀 19 · 📥 330 · 📦 20 · 📋 310 - 13% open · ⏱️ 06.12.2026):
 
 	```
 	git clone https://github.com/stfc/janus-core
 	```
-- [PyPi](https://pypi.org/project/janus-core) (📥 4K / month):
+- [PyPi](https://pypi.org/project/janus-core) (📥 5.9K / month):
 	```
 	pip install janus-core
 	```
 </details>
-<details><summary><b><a href="https://github.com/openmm/openmm-ml">OpenMM-ML</a></b> (🥉15 ·  ⭐ 180) - High level API for using machine learning models in OpenMM simulations. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/openmm/openmm-ml">OpenMM-ML</a></b> (🥉15 ·  ⭐ 190) - High level API for using machine learning models in OpenMM simulations. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/openmm/openmm-ml) (👨‍💻 12 · 🔀 44 · 📦 2 · 📋 85 - 31% open · ⏱️ 20.10.2026):
+- [GitHub](https://github.com/openmm/openmm-ml) (👨‍💻 12 · 🔀 48 · 📦 5 · 📋 85 - 29% open · ⏱️ 08.12.2026):
 
 	```
 	git clone https://github.com/openmm/openmm-ml
 	```
 </details>
-<details><summary><b><a href="https://github.com/mir-group/pair_nequip_allegro">pair_nequip_allegro</a></b> (🥉13 ·  ⭐ 65) - LAMMPS pair styles for NequIP and Allegro. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/mir-group/pair_nequip_allegro">pair_nequip_allegro</a></b> (🥉13 ·  ⭐ 67 · 💤) - LAMMPS pair styles for NequIP and Allegro. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/mir-group/pair_nequip_allegro) (👨‍💻 6 · 🔀 12 · 📋 52 - 23% open · ⏱️ 14.05.2026):
+- [GitHub](https://github.com/mir-group/pair_nequip_allegro) (👨‍💻 6 · 🔀 12 · 📋 53 - 22% open · ⏱️ 14.05.2026):
 
 	```
 	git clone https://github.com/mir-group/pair_nequip_allegro
@@ -519,7 +530,7 @@ _MD engines, plugins and calculators that run machine-learned potentials._
 </details>
 <details><summary><b><a href="https://github.com/molmod/psiflow">psiflow</a></b> (🥉12 ·  ⭐ 140) - scalable molecular simulation. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/molmod/psiflow) (👨‍💻 5 · 🔀 15 · 📋 60 - 18% open · ⏱️ 28.04.2026):
+- [GitHub](https://github.com/molmod/psiflow) (👨‍💻 5 · 🔀 15 · 📋 65 - 21% open · ⏱️ 09.11.2026):
 
 	```
 	git clone https://github.com/molmod/psiflow
@@ -527,7 +538,7 @@ _MD engines, plugins and calculators that run machine-learned potentials._
 </details>
 <details><summary><b><a href="https://github.com/openmm/openmm-torch">OpenMM Torch</a></b> (🥉11 ·  ⭐ 220) - OpenMM plugin to define forces with neural networks. <code>Unlicensed</code></summary>
 
-- [GitHub](https://github.com/openmm/openmm-torch) (👨‍💻 9 · 🔀 33 · 📋 110 - 33% open · ⏱️ 24.06.2026):
+- [GitHub](https://github.com/openmm/openmm-torch) (👨‍💻 9 · 🔀 33 · 📋 110 - 34% open · ⏱️ 24.06.2026):
 
 	```
 	git clone https://github.com/openmm/openmm-torch
@@ -549,55 +560,67 @@ _MD engines, plugins and calculators that run machine-learned potentials._
 
 _Workflows that generate training data, fit or fine-tune potentials iteratively._
 
-<details><summary><b><a href="https://github.com/deepmodeling/dpgen">DP-GEN</a></b> (🥇24 ·  ⭐ 400) - The deep potential generator to generate a deep-learning based model of interatomic potential energy and force field. <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code></summary>
+<details><summary><b><a href="https://github.com/deepmodeling/dpgen">DP-GEN</a></b> (🥇23 ·  ⭐ 410 · 📉) - The deep potential generator to generate a deep-learning based model of interatomic potential energy and force field. <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code></summary>
 
-- [GitHub](https://github.com/deepmodeling/dpgen) (👨‍💻 76 · 🔀 190 · 📥 2.1K · 📦 8 · 📋 370 - 2% open · ⏱️ 15.09.2026):
+- [GitHub](https://github.com/deepmodeling/dpgen) (👨‍💻 79 · 🔀 190 · 📥 2.1K · 📦 8 · 📋 370 - 1% open · ⏱️ 04.12.2026):
 
 	```
 	git clone https://github.com/deepmodeling/dpgen
 	```
-- [PyPi](https://pypi.org/project/dpgen) (📥 510 / month):
+- [PyPi](https://pypi.org/project/dpgen) (📥 440 / month):
 	```
 	pip install dpgen
 	```
 </details>
-<details><summary><b><a href="https://github.com/mir-group/flare">FLARE</a></b> (🥇22 ·  ⭐ 360) - An open-source Python package for creating fast and accurate interatomic potentials. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/mir-group/flare">FLARE</a></b> (🥇21 ·  ⭐ 370 · 📉) - An open-source Python package for creating fast and accurate interatomic potentials. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/mir-group/flare) (👨‍💻 44 · 🔀 77 · 📥 10 · 📦 12 · 📋 220 - 8% open · ⏱️ 19.09.2026):
+- [GitHub](https://github.com/mir-group/flare) (👨‍💻 44 · 🔀 76 · 📥 10 · 📦 12 · 📋 220 - 8% open · ⏱️ 19.09.2026):
 
 	```
 	git clone https://github.com/mir-group/flare
 	```
-- [PyPi](https://pypi.org/project/mir-flare) (📥 320 / month):
+- [PyPi](https://pypi.org/project/mir-flare) (📥 240 / month):
 	```
 	pip install mir-flare
 	```
 </details>
-<details><summary><b><a href="https://github.com/autoatml/autoplex">autoplex</a></b> (🥈18 ·  ⭐ 160) - Code for automated fitting of machine learned interatomic potentials. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code></summary>
+<details><summary><b><a href="https://github.com/autoatml/autoplex">autoplex</a></b> (🥈18 ·  ⭐ 170) - Code for automated fitting of machine learned interatomic potentials. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code></summary>
 
-- [GitHub](https://github.com/autoatml/autoplex) (👨‍💻 18 · 🔀 28 · 📦 2 · 📋 150 - 22% open · ⏱️ 21.10.2026):
+- [GitHub](https://github.com/autoatml/autoplex) (👨‍💻 19 · 🔀 30 · 📦 2 · 📋 160 - 22% open · ⏱️ 02.12.2026):
 
 	```
 	git clone https://github.com/autoatml/autoplex
 	```
-- [PyPi](https://pypi.org/project/autoplex) (📥 100 / month):
+- [PyPi](https://pypi.org/project/autoplex) (📥 150 / month):
 	```
 	pip install autoplex
 	```
 </details>
-<details><summary><b><a href="https://github.com/deepmodeling/dpgen2">DP-GEN2</a></b> (🥈18 ·  ⭐ 43) - 2nd generation of the Deep Potential GENerator. <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code></summary>
+<details><summary><b><a href="https://github.com/deepmodeling/dpgen2">DP-GEN2</a></b> (🥈16 ·  ⭐ 43 · 📉) - 2nd generation of the Deep Potential GENerator. <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code></summary>
 
-- [GitHub](https://github.com/deepmodeling/dpgen2) (👨‍💻 21 · 🔀 36 · 📦 6 · 📋 66 - 48% open · ⏱️ 07.09.2026):
+- [GitHub](https://github.com/deepmodeling/dpgen2) (👨‍💻 21 · 🔀 37 · 📦 6 · 📋 66 - 48% open · ⏱️ 07.09.2026):
 
 	```
 	git clone https://github.com/deepmodeling/dpgen2
 	```
-- [PyPi](https://pypi.org/project/dpgen2) (📥 57 / month):
+- [PyPi](https://pypi.org/project/dpgen2) (📥 34 / month):
 	```
 	pip install dpgen2
 	```
 </details>
-<details><summary><b><a href="https://github.com/libAtoms/workflow">wfl</a></b> (🥈16 ·  ⭐ 42) - python workflow toolkit. <code><a href="http://bit.ly/2KucAZR">GPL-2.0</a></code></summary>
+<details><summary><b><a href="https://github.com/stfc/aiida-mlip">aiida-mlip</a></b> (🥈16 ·  ⭐ 26) - machine learning interatomic potentials aiida plugin. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
+
+- [GitHub](https://github.com/stfc/aiida-mlip) (👨‍💻 10 · 🔀 15 · 📥 99 · 📦 5 · 📋 160 - 40% open · ⏱️ 01.12.2026):
+
+	```
+	git clone https://github.com/stfc/aiida-mlip
+	```
+- [PyPi](https://pypi.org/project/aiida-mlip) (📥 440 / month):
+	```
+	pip install aiida-mlip
+	```
+</details>
+<details><summary><b><a href="https://github.com/libAtoms/workflow">wfl</a></b> (🥉15 ·  ⭐ 42) - python workflow toolkit. <code><a href="http://bit.ly/2KucAZR">GPL-2.0</a></code></summary>
 
 - [GitHub](https://github.com/libAtoms/workflow) (👨‍💻 21 · 🔀 21 · 📦 6 · 📋 170 - 40% open · ⏱️ 22.07.2026):
 
@@ -605,40 +628,21 @@ _Workflows that generate training data, fit or fine-tune potentials iteratively.
 	git clone https://github.com/libAtoms/workflow
 	```
 </details>
-<details><summary><b><a href="https://github.com/stfc/aiida-mlip">aiida-mlip</a></b> (🥈16 ·  ⭐ 26) - machine learning interatomic potentials aiida plugin. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
-
-- [GitHub](https://github.com/stfc/aiida-mlip) (👨‍💻 10 · 🔀 14 · 📥 61 · 📦 4 · 📋 160 - 40% open · ⏱️ 02.10.2026):
-
-	```
-	git clone https://github.com/stfc/aiida-mlip
-	```
-- [PyPi](https://pypi.org/project/aiida-mlip) (📥 340 / month):
-	```
-	pip install aiida-mlip
-	```
-</details>
-<details><summary><b><a href="https://github.com/zincware/IPSuite">IPSuite</a></b> (🥈16 ·  ⭐ 25 · 💤) - Machine Learned Interatomic Potential Tools. <code><a href="http://bit.ly/2M0xmjV">EPL-2.0</a></code></summary>
+<details><summary><b><a href="https://github.com/zincware/IPSuite">IPSuite</a></b> (🥉15 ·  ⭐ 25 · 💤) - Machine Learned Interatomic Potential Tools. <code><a href="http://bit.ly/2M0xmjV">EPL-2.0</a></code></summary>
 
 - [GitHub](https://github.com/zincware/IPSuite) (👨‍💻 9 · 🔀 13 · 📦 14 · 📋 160 - 42% open · ⏱️ 13.03.2026):
 
 	```
 	git clone https://github.com/zincware/IPSuite
 	```
-- [PyPi](https://pypi.org/project/ipsuite) (📥 300 / month):
+- [PyPi](https://pypi.org/project/ipsuite) (📥 120 / month):
 	```
 	pip install ipsuite
 	```
 </details>
-<details><summary><b><a href="https://github.com/FitSNAP/FitSNAP">FitSNAP</a></b> (🥉14 ·  ⭐ 190 · 💤) - Software for generating machine-learning interatomic potentials for LAMMPS. <code><a href="http://bit.ly/2KucAZR">GPL-2.0</a></code></summary>
+<details><summary>Show 4 hidden projects...</summary>
 
-- [GitHub](https://github.com/FitSNAP/FitSNAP) (👨‍💻 23 · 🔀 64 · 📥 19 · 📋 75 - 16% open · ⏱️ 17.10.2025):
-
-	```
-	git clone https://github.com/FitSNAP/FitSNAP
-	```
-</details>
-<details><summary>Show 3 hidden projects...</summary>
-
+- <b><a href="https://github.com/FitSNAP/FitSNAP">FitSNAP</a></b> (🥉14 ·  ⭐ 190 · 💀) - Software for generating machine-learning interatomic potentials for LAMMPS. <code><a href="http://bit.ly/2KucAZR">GPL-2.0</a></code>
 - <b><a href="https://github.com/ulissigroup/finetuna">FINETUNA</a></b> (🥉9 ·  ⭐ 71 · 💀) - Active Learning for Machine Learning Potentials. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
 - <b><a href="https://github.com/ACEsuit/ACEHAL">ACEHAL</a></b> (🥉5 ·  ⭐ 16 · 💀) - Hyperactive learning (HAL) for building ACE potentials. <code>Unlicensed</code>
 - <b><a href="https://github.com/nec-research/alebrew">ALEBREW</a></b> (🥉4 ·  ⭐ 21 · 💀) - Official repository for the paper Uncertainty-biased molecular dynamics for learning uniformly accurate interatomic.. <code><a href="https://github.com/nec-research/alebrew/blob/HEAD/LICENSE.txt">Custom</a></code>
@@ -651,40 +655,28 @@ _Workflows that generate training data, fit or fine-tune potentials iteratively.
 
 _Training data used by the potentials above._
 
-<details><summary><b><a href="https://github.com/jla-gardner/load-atoms">load-atoms</a></b> (🥇14 ·  ⭐ 49 · 💤) - download and manipulate atomistic datasets. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/openmm/spice-dataset">SPICE</a></b> (🥈13 ·  ⭐ 210 · 💤) - A collection of QM data for training potential functions. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>ωB97M</code> <code>molecules</code></summary>
 
-- [GitHub](https://github.com/jla-gardner/load-atoms) (👨‍💻 5 · 🔀 5 · 📦 8 · 📋 34 - 11% open · ⏱️ 25.11.2025):
-
-	```
-	git clone https://github.com/jla-gardner/load-atoms
-	```
-- [PyPi](https://pypi.org/project/load-atoms) (📥 710 / month):
-	```
-	pip install load-atoms
-	```
-</details>
-<details><summary><b><a href="https://github.com/AIRI-Institute/nablaDFT">nablaDFT</a></b> (🥈12 ·  ⭐ 240 · 💤) - nablaDFT: Large-Scale Conformational Energy and Hamiltonian Prediction benchmark and dataset. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>molecules</code></summary>
-
-- [GitHub](https://github.com/AIRI-Institute/nablaDFT) (👨‍💻 9 · 🔀 25 · 📋 28 - 10% open · ⏱️ 31.12.2025):
-
-	```
-	git clone https://github.com/AIRI-Institute/nablaDFT
-	```
-</details>
-<details><summary><b><a href="https://github.com/openmm/spice-dataset">SPICE</a></b> (🥈12 ·  ⭐ 210 · 💤) - A collection of QM data for training potential functions. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>ωB97M</code> <code>molecules</code></summary>
-
-- [GitHub](https://github.com/openmm/spice-dataset) (🔀 11 · 📥 450 · 📋 74 - 25% open · ⏱️ 25.02.2026):
+- [GitHub](https://github.com/openmm/spice-dataset) (🔀 11 · 📥 1.2K · 📋 74 - 25% open · ⏱️ 25.02.2026):
 
 	```
 	git clone https://github.com/openmm/spice-dataset
 	```
 </details>
-<details><summary><b><a href="https://github.com/materialyzeai/matpes">MatPES</a></b> (🥈11 ·  ⭐ 61) - A foundational potential energy dataset for materials. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code>PBE(+U)</code> <code>r2SCAN</code></summary>
+<details><summary><b><a href="https://github.com/materialyzeai/matpes">MatPES</a></b> (🥈13 ·  ⭐ 62) - A foundational potential energy dataset for materials. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code> <code>PBE(+U)</code> <code>r2SCAN</code></summary>
 
-- [GitHub](https://github.com/materialyzeai/matpes) (👨‍💻 3 · 🔀 5 · ⏱️ 01.07.2026):
+- [GitHub](https://github.com/materialyzeai/matpes) (👨‍💻 3 · 🔀 5 · 📋 9 - 11% open · ⏱️ 30.11.2026):
 
 	```
 	git clone https://github.com/materialyzeai/matpes
+	```
+</details>
+<details><summary><b><a href="https://github.com/AIRI-Institute/nablaDFT">nablaDFT</a></b> (🥈12 ·  ⭐ 240 · 💤) - nablaDFT: Large-Scale Conformational Energy and Hamiltonian Prediction benchmark and dataset. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>molecules</code></summary>
+
+- [GitHub](https://github.com/AIRI-Institute/nablaDFT) (👨‍💻 9 · 🔀 24 · 📋 28 - 10% open · ⏱️ 31.12.2025):
+
+	```
+	git clone https://github.com/AIRI-Institute/nablaDFT
 	```
 </details>
 <details><summary><b><a href="https://figshare.com/articles/dataset/Materials_Project_Trjectory_MPtrj_Dataset/23713842">MPtrj</a></b> (🥉3) - PBE/PBE+U relaxation trajectories from the Materials Project, released with CHGNet. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>PBE(+U)</code></summary>
@@ -702,9 +694,10 @@ _Training data used by the potentials above._
 <details><summary><b><a href="https://alexandria.icams.rub.de/">Alexandria</a></b> (🥉1) - Database of DFT calculations for periodic materials. sAlex, a subset, is used in many universal potentials. <code>Unlicensed</code> <code>PBE(+U)</code></summary>
 
 - _No project information available._</details>
-<details><summary>Show 2 hidden projects...</summary>
+<details><summary>Show 3 hidden projects...</summary>
 
-- <b><a href="https://github.com/valence-labs/OpenQDC">OpenQDC</a></b> (🥇13 ·  ⭐ 69 · 💀) - Repository of Quantum Datasets Publicly Available. <code><a href="https://tldrlegal.com/search?q=CC-BY-NC-4.0">CC-BY-NC-4.0</a></code> <code>molecules</code>
+- <b><a href="https://github.com/valence-labs/OpenQDC">OpenQDC</a></b> (🥇14 ·  ⭐ 71 · 💀) - Repository of Quantum Datasets Publicly Available. <code><a href="https://tldrlegal.com/search?q=CC-BY-NC-4.0">CC-BY-NC-4.0</a></code> <code>molecules</code>
+- <b><a href="https://github.com/jla-gardner/load-atoms">load-atoms</a></b> (🥇14 ·  ⭐ 49 · 💀) - download and manipulate atomistic datasets. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
 - <b><a href="https://github.com/aiqm/ANI1x_datasets">ANI-1x / ANI-1ccx</a></b> (🥉6 ·  ⭐ 71 · 💀) - The ANI-1ccx and ANI-1x data sets, coupled-cluster and density functional theory properties for organic molecules. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code>molecules</code>
 </details>
 <br>
@@ -715,45 +708,33 @@ _Training data used by the potentials above._
 
 _Leaderboards and test suites for machine-learned potentials._
 
-<details><summary><b><a href="https://matbench-discovery.materialsproject.org">Matbench Discovery</a></b> (🥇21 ·  ⭐ 260) - An evaluation framework for machine learning models simulating high-throughput materials discovery. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://matbench-discovery.materialsproject.org">Matbench Discovery</a></b> (🥇23 ·  ⭐ 270) - An evaluation framework for machine learning models simulating high-throughput materials discovery. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/janosh/matbench-discovery) (👨‍💻 36 · 🔀 72 · 📥 2.3K · 📦 8 · ⏱️ 19.10.2026):
+- [GitHub](https://github.com/janosh/matbench-discovery) (👨‍💻 45 · 🔀 84 · 📥 14K · 📦 8 · 📋 81 - 1% open · ⏱️ 04.12.2026):
 
 	```
 	git clone https://github.com/janosh/matbench-discovery
 	```
-- [PyPi](https://pypi.org/project/matbench-discovery) (📥 1.9K / month):
+- [PyPi](https://pypi.org/project/matbench-discovery) (📥 8.5K / month):
 	```
 	pip install matbench-discovery
 	```
 </details>
-<details><summary><b><a href="https://github.com/ddmms/ml-peg">ML-PEG</a></b> (🥈18 ·  ⭐ 71) - ML Performance and Extrapolation Guide (reference deployment https://ml-peg.stfc.ac.uk). <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code></summary>
+<details><summary><b><a href="https://github.com/ddmms/ml-peg">ML-PEG</a></b> (🥈19 ·  ⭐ 73) - ML Performance and Extrapolation Guide (reference deployment https://ml-peg.stfc.ac.uk). <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code></summary>
 
-- [GitHub](https://github.com/ddmms/ml-peg) (👨‍💻 44 · 🔀 72 · 📥 68 · 📋 350 - 45% open · ⏱️ 22.10.2026):
+- [GitHub](https://github.com/ddmms/ml-peg) (👨‍💻 57 · 🔀 81 · 📥 130 · 📋 380 - 38% open · ⏱️ 10.12.2026):
 
 	```
 	git clone https://github.com/ddmms/ml-peg
 	```
-- [PyPi](https://pypi.org/project/ml-peg) (📥 140 / month):
+- [PyPi](https://pypi.org/project/ml-peg) (📥 170 / month):
 	```
 	pip install ml-peg
 	```
 </details>
-<details><summary><b><a href="https://github.com/basf/mlipx">mlipx</a></b> (🥈14 ·  ⭐ 110 · 💤) - Machine-Learned Interatomic Potential eXploration (mlipx) is designed at BASF for evaluating machine-learned.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
+<details><summary><b><a href="https://github.com/deepmodeling/LAMBench">LAMBench</a></b> (🥈14 ·  ⭐ 21) - A benchmark for Large Atomistic Models. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
 
-- [GitHub](https://github.com/basf/mlipx) (👨‍💻 5 · 🔀 8 · 📦 7 · 📋 14 - 14% open · ⏱️ 16.10.2025):
-
-	```
-	git clone https://github.com/basf/mlipx
-	```
-- [PyPi](https://pypi.org/project/mlipx) (📥 2.4K / month):
-	```
-	pip install mlipx
-	```
-</details>
-<details><summary><b><a href="https://github.com/deepmodeling/LAMBench">LAMBench</a></b> (🥉13 ·  ⭐ 20) - A benchmark for Large Atomistic Models. <code><a href="http://bit.ly/34MBwT8">MIT</a></code></summary>
-
-- [GitHub](https://github.com/deepmodeling/LAMBench) (👨‍💻 5 · 🔀 11 · 📋 140 - 7% open · ⏱️ 30.09.2026):
+- [GitHub](https://github.com/deepmodeling/LAMBench) (👨‍💻 5 · 🔀 11 · 📋 140 - 7% open · ⏱️ 26.11.2026):
 
 	```
 	git clone https://github.com/deepmodeling/LAMBench
@@ -761,21 +742,22 @@ _Leaderboards and test suites for machine-learned potentials._
 </details>
 <details><summary><b><a href="https://github.com/atomind-ai/mlip-arena">MLIP Arena</a></b> (🥉12 ·  ⭐ 110) - [NeurIPS 25 Spotlight] Fair and transparent benchmark of machine learning interatomic potentials (MLIPs), beyond basic.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
 
-- [GitHub](https://github.com/atomind-ai/mlip-arena) (👨‍💻 3 · 🔀 10 · 📦 2 · 📋 20 - 50% open · ⏱️ 16.06.2026):
+- [GitHub](https://github.com/atomind-ai/mlip-arena) (👨‍💻 3 · 🔀 9 · 📦 2 · 📋 20 - 50% open · ⏱️ 16.06.2026):
 
 	```
 	git clone https://github.com/atomind-ai/mlip-arena
 	```
-- [PyPi](https://pypi.org/project/mlip-arena) (📥 77 / month):
+- [PyPi](https://pypi.org/project/mlip-arena) (📥 120 / month):
 	```
 	pip install mlip-arena
 	```
 </details>
-<details><summary>Show 3 hidden projects...</summary>
+<details><summary>Show 4 hidden projects...</summary>
 
-- <b><a href="https://github.com/usnistgov/jarvis_leaderboard">JARVIS-Leaderboard</a></b> (🥉10 ·  ⭐ 76 · 💀) - A large scale benchmark of materials design methods: https://www.nature.com/articles/s41524-024-01259-w. <code><a href="https://github.com/usnistgov/jarvis_leaderboard/blob/HEAD/LICENSE.rst">Custom</a></code>
-- <b><a href="https://github.com/usnistgov/chipsff">CHIPS-FF</a></b> (🥉6 ·  ⭐ 14 · 💀) - Evaluation of universal machine learning force-fields https://doi.org/10.1021/acsmaterialslett.5c00093. <code><a href="https://github.com/usnistgov/chipsff/blob/HEAD/LICENSE.rst">Custom</a></code>
-- <b><a href="https://github.com/janosh/ffonons">ffonons</a></b> (🥉3 ·  ⭐ 24 · 💀) - Phonons from ML force fields. <code>Unlicensed</code>
+- <b><a href="https://github.com/basf/mlipx">mlipx</a></b> (🥈14 ·  ⭐ 110 · 💀) - Machine-Learned Interatomic Potential eXploration (mlipx) is designed at BASF for evaluating machine-learned.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/usnistgov/jarvis_leaderboard">JARVIS-Leaderboard</a></b> (🥉10 ·  ⭐ 75 · 💀) - A large scale benchmark of materials design methods: https://www.nature.com/articles/s41524-024-01259-w. <code><a href="https://github.com/usnistgov/jarvis_leaderboard/blob/HEAD/LICENSE.rst">Custom</a></code>
+- <b><a href="https://github.com/usnistgov/chipsff">CHIPS-FF</a></b> (🥉6 ·  ⭐ 15 · 💀) - Evaluation of universal machine learning force-fields https://doi.org/10.1021/acsmaterialslett.5c00093. <code><a href="https://github.com/usnistgov/chipsff/blob/HEAD/LICENSE.rst">Custom</a></code>
+- <b><a href="https://github.com/janosh/ffonons">ffonons</a></b> (🥉3 ·  ⭐ 23 · 💀) - Phonons from ML force fields. <code>Unlicensed</code>
 </details>
 
 ---
